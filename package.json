@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@neondatabase/serverless": "^0.8.1",
-    "drizzle-orm": "^0.29.3",
+    "drizzle-orm": "^0.45.2",
     "hono": "^3.12.12",
     "postgres": "^3.4.3"
   }
